@@ -1,5 +1,3 @@
-# my-research-papers
-
 # 연구 기록 | Research Portfolio
 
 직접 참여한 연구의 수행 과정과 본인 기여를 정리하는 저장소입니다.
